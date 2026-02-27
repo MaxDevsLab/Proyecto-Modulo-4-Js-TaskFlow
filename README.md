@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| 📅 **Fecha** | 20 de febrero de 2026 |
+| 📅 **Fecha** | 21 de febrero de 2026 |
 | 👩‍🏫 **Docente** | Sabina Romero |
 | 🎓 **Estudiante** | Maximiliano Vilugrón |
 | 📚 **Módulo** | 4: Programación Avanzada en JavaScript |
